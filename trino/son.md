@@ -6,8 +6,6 @@ Debezium
 Bölüm 4.1'de, adaptör tablosundan sonra şu notu ekle:
 Debezium 3.7.1 Oracle Snapshot Lock Değişikliği: Bu sürümde Oracle Connector, initial snapshot sırasında aldığı tablo kilitlerini snapshot tamamlanana kadar tutar. Önceki davranıştan farklı olarak kilitler yalnızca tablo şemaları okunduktan sonra bırakılmaz. Bu değişiklik snapshot sırasında şema değişikliklerinden kaynaklanabilecek ORA-01466 riskini azaltırken, uzun süren snapshot'larda DDL operasyonlarının beklemesine neden olabilir. Bu nedenle snapshot süresi ve uygulama DDL takvimi birlikte planlanmalıdır.
 
-
-
 # CDC Platformu Değerlendirme Raporu: Apache Flink CDC vs. Debezium
 
 **Değerlendirme tarihi:** 7 Aralık 2026
